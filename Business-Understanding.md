@@ -1,4 +1,4 @@
-1.1 Identification of business goals
+1.1 Identification of business goals  
 1.1.1 Background
 Our data mining project is conducted for The Open University, public non-profit higher education institution based in the UK. The Open University delivers knowledge exclusively via distance learning in over 100 countries worldwide. There are Bachelor and Master levels available in various fields such as Business, Engineering, Law, Languages, Mathematics and Statistics, Psychology etc. 
 Main customer segment of The Open University is people seeking for formal education but unable to attend classes in traditional campus-based universities. Those are mainly young people under 35, busy with full-time or part-time jobs. The main issue the institution is currently having is a high dropout rate (over 30%). At the same time, The Open University has a quite extensive database on students` performance, demographical data, and interaction with Virtual Learning Environment which is not fully used so far.
